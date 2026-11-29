@@ -1,0 +1,99 @@
+:root{
+    --color1:#010309;
+    --color2:#de8c8c;
+    --color3:#000000;
+    --color4:#ffffff;
+}
+body{
+    font-family: "work sans",arial, sans-serif;
+    color:var(--color1);
+    background-color:var(--color2);
+    line-height:1.6;
+}
+h1,h2{
+    font-family: "fraunces", georgia, serif;
+}
+a{
+    text-decoration:none;
+    color:var(--color1);
+}
+header .cabecera{
+    background-color:var(--color2);
+    border-bottom:3px solid var(--color3);
+}
+.logo{
+    font-family: "fraunces", georgia, serif;
+    font-size:2.2rem;
+    font-weight:700;
+    letter-spacing:2px;
+    color:var(--color1);
+}
+.cabecera .nav-link{
+    color:var(--color1);
+    border-bottom:3px solid transparent;
+}
+.cabecera .nav-link:hover,.cabecera .nav-link.activo{
+    color:var(--color3);
+    border-bottom:3px solid var(--color3);
+}
+.nav-link i{
+    margin-right:6px;
+}
+.carousel-item img{
+    max-height:420px;
+    object-fit:cover;
+}
+.carousel-caption{
+    background:rgba(0,0,0,.55);
+    border-radius:6px;
+}
+.card{
+    border:1px solid var(--color3);
+    color:var(--color1);
+}
+.almacen .card-img-top{
+    height:200px;
+    object-fit:contain;
+    background:var(--color4);
+}
+.icono{
+    font-size:2.5rem;
+    color:var(--color3);
+}
+.foto{
+    width:160px;
+    height:160px;
+    object-fit:cover;
+    border:3px solid var(--color3);
+}
+.redes{
+    display:flex;
+    justify-content:center;
+    gap:14px;
+    list-style:none;
+    margin:10px 0;
+    padding:0;
+}
+.redes a{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    background:var(--color4);
+    color:var(--color1);
+    font-size:1.2rem;
+    transition:.3s;
+}
+.redes a:hover{
+    background:var(--color2);
+    transform:translateY(-3px);
+}
+footer{
+    text-align:center;
+    padding:20px;
+    font-size:.85rem;
+    background:var(--color1);
+    color:var(--color2);
+}
